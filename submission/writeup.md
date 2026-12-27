@@ -4,7 +4,7 @@
 
 - Live app: https://udworld5-svg.github.io/truthdose/
 - Code: https://github.com/udworld5-svg/truthdose
-- Demo video: `submission/truthdose-demo.mp4` (1280×720, H.264, captions on screen, about 3 minutes)
+- Demo video: `submission/truthdose-demo.mp4` (1280×720, H.264, large captions on screen, 2:49, 4.5 MB, silent with on-screen text)
 
 > **Medical safety disclaimer.** TruthDose is an educational tool, not medical advice. It cannot diagnose or treat any illness. It never tells anyone to stop, skip or change prescribed medicine, and it never names a drug dose. For personal health decisions, talk to a qualified doctor.
 

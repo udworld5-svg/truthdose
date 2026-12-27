@@ -74,51 +74,51 @@ try {
 
   // ---------- 1. INTRO ----------
   await cap('HACK THE CURE · TRACK: HEALTH EDUCATION & MISINFORMATION', 'TruthDose',
-    'Check a health claim before you share it, and learn why it is wrong.', 8000);
+    'Check a health claim before you share it, and learn why it is wrong.', 6200);
 
   // ---------- 2. PROBLEM ----------
   await cap('THE PROBLEM', 'False health tips reach families fast',
-    'Teenagers and families in India get health advice on WhatsApp, YouTube and Instagram.', 8000);
+    'Teenagers and families in India get health advice on WhatsApp, YouTube and Instagram.', 6700);
   await app.locator('[data-testid="claim-input"]').click();
   await app.locator('[data-testid="claim-input"]').pressSequentially(MISLEADING.slice(0, 60), { delay: 15 });
   await cap('THE PROBLEM', 'Miracle cures. Fake boosters. Dangerous remedies.',
-    'Messages say: stop your insulin, this juice cures diabetes. People trust them because they come from family.', 8500);
+    'Messages say: stop your insulin, this juice cures diabetes. People trust them because they come from family.', 7000);
   await app.locator('[data-testid="claim-input"]').pressSequentially(MISLEADING.slice(60), { delay: 15 });
 
   // ---------- 3. CHECK A CLAIM ----------
   await cap('STEP 1 · CHECK A CLAIM', 'Paste it. Tap Check.',
-    'TruthDose reads the message on your device. No account, no server, no internet needed.', 6500);
+    'TruthDose reads the message on your device. No account, no server, no internet needed.', 5200);
   await app.locator('[data-testid="check-btn"]').click();
   await app.locator('[data-testid="verdict-card"]').waitFor();
   await sleep(page, 600);
 
   // ---------- 4. VERDICT ----------
   await cap('STEP 2 · THE VERDICT', 'Verdict: Misleading, 91% confidence',
-    'Red-flag rules plus a real trained text classifier. The classifier is TF-IDF plus logistic regression, running fully in the browser.', 8500);
+    'Red-flag rules plus a real trained text classifier. The classifier is TF-IDF plus logistic regression, running fully in the browser.', 7000);
 
   // ---------- 5. RED FLAGS ----------
   await cap('STEP 3 · RED FLAGS', 'Red flags, named and explained',
-    'Miracle cure. Replaces prescribed medicine. Fear and urgency. Unproven ingredient. No source.', 7000);
+    'Miracle cure. Replaces prescribed medicine. Fear and urgency. Unproven ingredient. No source.', 6200);
   await app.evaluate(() => document.querySelectorAll('.flag-item')[2].scrollIntoView({ block: 'start' }));
   await sleep(page, 700);
   await cap('STEP 3 · RED FLAGS', 'Each flag is explained in plain words',
-    'The app shows the exact words that set off the flag, and what to do about it.', 7000);
+    'The app shows the exact words that set off the flag, and what to do about it.', 5700);
 
   // ---------- 6. WHAT IS TRUE + SAFE NEXT STEP ----------
   await app.evaluate(() => document.querySelector('[data-testid="truth-block"]').scrollIntoView({ block: 'start' }));
   await sleep(page, 500);
   await cap('STEP 4 · WHAT IS ACTUALLY TRUE', 'The truth and the safe next step',
-    'No juice or herb has been shown to cure diabetes. Do not stop or change your medicine. Talk to your doctor.', 8000);
+    'No juice or herb has been shown to cure diabetes. Do not stop or change your medicine. Talk to your doctor.', 6700);
 
   // ---------- 7. DO NOT FORWARD + SAFE REPLY ----------
   await app.evaluate(() => document.querySelector('[data-testid="forward-warning"]').scrollIntoView({ block: 'start' }));
   await sleep(page, 500);
   await cap('STEP 5 · SHARE SAFETY', 'Do not forward this message',
-    'A big warning, with the reasons. Sharing a false health claim can harm someone you love.', 7000);
+    'A big warning, with the reasons. Sharing a false health claim can harm someone you love.', 6200);
   await app.evaluate(() => document.querySelector('[data-testid="reply-block"]').scrollIntoView({ block: 'start' }));
   await sleep(page, 500);
   await cap('STEP 5 · SHARE SAFETY', 'A calm, respectful safe reply to copy',
-    'Send it back to the family member who forwarded the claim. It explains the problem without a fight.', 7000);
+    'Send it back to the family member who forwarded the claim. It explains the problem without a fight.', 6200);
   await app.locator('[data-testid="copy-reply"]').click();
   await sleep(page, 900);
 
@@ -126,19 +126,19 @@ try {
   await app.locator('#tab-learn').click();
   await sleep(page, 500);
   await cap('STEP 6 · LEARN MODE', 'Learn to spot the red flags',
-    'Eleven short lessons, one for each red flag, with three examples each. This is the health education half.', 7000);
+    'Eleven short lessons, one for each red flag, with three examples each. This is the health education half.', 5700);
   await app.locator('[data-testid="lesson-toggle"][data-lesson="miracle_cure"]').click();
   await sleep(page, 500);
   await app.evaluate(() => document.querySelector('[data-testid="lesson"][data-lesson="miracle_cure"]').scrollIntoView({ block: 'start' }));
   await sleep(page, 600);
   await cap('STEP 6 · LEARN MODE', 'Three examples in every lesson',
-    'Each example shows why it is a red flag, and what to do when you see one.', 6500);
+    'Each example shows why it is a red flag, and what to do when you see one.', 5700);
 
   // ---------- 9. QUIZ ----------
   await app.evaluate(() => document.querySelector('#quiz-card').scrollIntoView({ block: 'start' }));
   await sleep(page, 500);
   await cap('STEP 7 · PRACTICE QUIZ', 'A scored quiz that is saved locally',
-    'One question per red flag. Pick the flag, get instant feedback, and build a daily streak.', 7000);
+    'One question per red flag. Pick the flag, get instant feedback, and build a daily streak.', 6200);
   const q0 = await app.evaluate(async () => (await import('./js/learn.js')).buildQuiz()[0]);
   await app.evaluate((ans) => [...document.querySelectorAll('[data-testid="quiz-option"]')].find((b) => b.dataset.option === ans).click(), q0.answer);
   await sleep(page, 1200);
@@ -154,7 +154,7 @@ try {
   await app.locator('[data-testid="quiz-retry"]').waitFor();
   await sleep(page, 600);
   await cap('STEP 7 · PRACTICE QUIZ', '11 out of 11: quiz complete',
-    'The score and streak are saved in the browser. No account, no cloud.', 5500);
+    'The score and streak are saved in the browser. No account, no cloud.', 5000);
   await app.locator('[data-testid="lesson-toggle"][data-lesson="no_source"]').click();
   await sleep(page, 200);
 
@@ -173,23 +173,23 @@ try {
   await app.locator('#tab-dashboard').click();
   await sleep(page, 700);
   await cap('STEP 8 · DASHBOARD', 'Your learning at a glance',
-    'Claims checked, verdicts by type, the red flags you see most, quiz score and streak. All stored on this device.', 8000);
+    'Claims checked, verdicts by type, the red flags you see most, quiz score and streak. All stored on this device.', 6700);
   await app.evaluate(() => document.querySelector('[data-testid="dash-flags"]').scrollIntoView({ block: 'center' }));
   await sleep(page, 800);
 
   // ---------- 11. DATASET & ACCURACY ----------
   await cap('DATA & EVALUATION', '126 labelled claims. Honest numbers.',
-    'Built by hand: 90 training claims and 36 held-out claims the model never saw during training.', 7500);
+    'Built by hand: 90 training claims and 36 held-out claims the model never saw during training.', 6200);
   await cap('DATA & EVALUATION', 'Measured on the 36 held-out claims',
-    'Classifier alone: 80.6% accuracy. Red-flag rules plus classifier: 100%. Claim type: 97%. Red-flag F1: 0.99.', 8000);
+    'Classifier alone: 80.6% accuracy. Red-flag rules plus classifier: 100%. Claim type: 97%. Red-flag F1: 0.99.', 6700);
   await cap('DATA & EVALUATION', 'Limits we do not hide',
-    'Only 126 claims, written by one student. This is not real-world accuracy. Real use needs a bigger, expert-checked dataset.', 8000);
+    'Only 126 claims, written by one student. This is not real-world accuracy. Real use needs a bigger, expert-checked dataset.', 6700);
 
   // ---------- 12. OFFLINE ----------
   await app.locator('#tab-check').click();
   await sleep(page, 400);
   await cap('WORKS OFFLINE', 'No internet? It still works.',
-    'A service worker saves the whole app on first load. Let us switch off the network and reload.', 6500);
+    'A service worker saves the whole app on first load. Let us switch off the network and reload.', 5700);
   await context.setOffline(true);
   await page.evaluate(() => window.studio.net(true));
   await sleep(page, 400);
@@ -203,15 +203,15 @@ try {
   await app.locator('[data-testid="verdict-card"]').waitFor();
   await sleep(page, 900);
   await cap('WORKS OFFLINE', 'Offline: same verdict, same red flags',
-    'The app, the model and the lessons all load from the cache. Useful on slow or costly mobile data.', 6500);
+    'The app, the model and the lessons all load from the cache. Useful on slow or costly mobile data.', 5700);
   await context.setOffline(false);
   await page.evaluate(() => window.studio.net(false));
 
   // ---------- 13. OUTRO ----------
   await cap('HACK THE CURE · HEALTH EDUCATION & MISINFORMATION', 'TruthDose',
-    'Free. No account. No tracking. Check a claim, learn the red flags, and stop misinformation before you share it.', 8000);
+    'Free. No account. No tracking. Check a claim, learn the red flags, and stop misinformation before you share it.', 6700);
   await cap('THANK YOU', 'Educational tool, not medical advice.',
-    'For personal health decisions, talk to a qualified doctor. Code, data and tests: github.com/udworld5-svg/truthdose', 6500);
+    'For personal health decisions, talk to a qualified doctor. Code, data and tests: github.com/udworld5-svg/truthdose', 5700);
 
   console.log(stamp(), 'Recording done');
 } finally {
