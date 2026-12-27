@@ -1,0 +1,455 @@
+{
+  "generatedAt": "2026-12-27",
+  "dataset": {
+    "total": 126,
+    "train": 90,
+    "test": 36,
+    "classes": [
+      "misleading",
+      "needs_evidence",
+      "supported"
+    ],
+    "types": [
+      "cancer_cure",
+      "diabetes_cure",
+      "home_remedy",
+      "immunity",
+      "mental_health",
+      "nutrition",
+      "supplement",
+      "vaccine_myth",
+      "weight_loss"
+    ]
+  },
+  "model": {
+    "lambda": 0.0005,
+    "epochs": 400,
+    "lr": 0.05,
+    "cvFolds": 5,
+    "cvAccuracyTrain": 0.7556,
+    "vocabSize": 1703
+  },
+  "train": {
+    "name": "train (seen by the model)",
+    "n": 90,
+    "classifierAlone": {
+      "accuracy": 1,
+      "perClass": {
+        "misleading": {
+          "support": 48,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "needs_evidence": {
+          "support": 24,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "supported": {
+          "support": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "confusion": {
+        "misleading": {
+          "misleading": 48,
+          "needs_evidence": 0,
+          "supported": 0
+        },
+        "needs_evidence": {
+          "misleading": 0,
+          "needs_evidence": 24,
+          "supported": 0
+        },
+        "supported": {
+          "misleading": 0,
+          "needs_evidence": 0,
+          "supported": 18
+        }
+      }
+    },
+    "fullSystem": {
+      "accuracy": 1,
+      "perClass": {
+        "misleading": {
+          "support": 48,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "needs_evidence": {
+          "support": 24,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "supported": {
+          "support": 18,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "confusion": {
+        "misleading": {
+          "misleading": 48,
+          "needs_evidence": 0,
+          "supported": 0
+        },
+        "needs_evidence": {
+          "misleading": 0,
+          "needs_evidence": 24,
+          "supported": 0
+        },
+        "supported": {
+          "misleading": 0,
+          "needs_evidence": 0,
+          "supported": 18
+        }
+      }
+    },
+    "typeDetection": {
+      "accuracy": 0.978,
+      "perType": {
+        "cancer_cure": {
+          "n": 10,
+          "correct": 10
+        },
+        "diabetes_cure": {
+          "n": 10,
+          "correct": 10
+        },
+        "home_remedy": {
+          "n": 8,
+          "correct": 8
+        },
+        "immunity": {
+          "n": 12,
+          "correct": 12
+        },
+        "mental_health": {
+          "n": 10,
+          "correct": 10
+        },
+        "nutrition": {
+          "n": 9,
+          "correct": 9
+        },
+        "supplement": {
+          "n": 9,
+          "correct": 8
+        },
+        "vaccine_myth": {
+          "n": 10,
+          "correct": 10
+        },
+        "weight_loss": {
+          "n": 12,
+          "correct": 11
+        }
+      }
+    },
+    "redFlags": {
+      "precision": 0.987,
+      "recall": 0.944,
+      "f1": 0.965,
+      "exactSetMatch": "76/90",
+      "perFlag": {
+        "Before and after photos": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "\"Doctors do not want you to know\"": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "False or vague authority": {
+          "tp": 19,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1,
+          "recall": 0.95
+        },
+        "Fear and urgency": {
+          "tp": 21,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "Huge dose or \"detox\"": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1,
+          "recall": 0.889
+        },
+        "Miracle cure": {
+          "tp": 18,
+          "fp": 2,
+          "fn": 0,
+          "precision": 0.9,
+          "recall": 1
+        },
+        "No source": {
+          "tp": 69,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1,
+          "recall": 0.958
+        },
+        "Numbers with no study": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1,
+          "recall": 0.889
+        },
+        "One personal story as proof": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "Replaces prescribed medicine": {
+          "tp": 10,
+          "fp": 1,
+          "fn": 1,
+          "precision": 0.909,
+          "recall": 0.909
+        },
+        "Unproven ingredient or remedy": {
+          "tp": 41,
+          "fp": 0,
+          "fn": 6,
+          "precision": 1,
+          "recall": 0.872
+        }
+      }
+    },
+    "errors": []
+  },
+  "test": {
+    "name": "held-out test (never seen in training)",
+    "n": 36,
+    "classifierAlone": {
+      "accuracy": 0.806,
+      "perClass": {
+        "misleading": {
+          "support": 17,
+          "precision": 0.708,
+          "recall": 1,
+          "f1": 0.829
+        },
+        "needs_evidence": {
+          "support": 10,
+          "precision": 1,
+          "recall": 0.4,
+          "f1": 0.571
+        },
+        "supported": {
+          "support": 9,
+          "precision": 1,
+          "recall": 0.889,
+          "f1": 0.941
+        }
+      },
+      "confusion": {
+        "misleading": {
+          "misleading": 17,
+          "needs_evidence": 0,
+          "supported": 0
+        },
+        "needs_evidence": {
+          "misleading": 6,
+          "needs_evidence": 4,
+          "supported": 0
+        },
+        "supported": {
+          "misleading": 1,
+          "needs_evidence": 0,
+          "supported": 8
+        }
+      }
+    },
+    "fullSystem": {
+      "accuracy": 1,
+      "perClass": {
+        "misleading": {
+          "support": 17,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "needs_evidence": {
+          "support": 10,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        },
+        "supported": {
+          "support": 9,
+          "precision": 1,
+          "recall": 1,
+          "f1": 1
+        }
+      },
+      "confusion": {
+        "misleading": {
+          "misleading": 17,
+          "needs_evidence": 0,
+          "supported": 0
+        },
+        "needs_evidence": {
+          "misleading": 0,
+          "needs_evidence": 10,
+          "supported": 0
+        },
+        "supported": {
+          "misleading": 0,
+          "needs_evidence": 0,
+          "supported": 9
+        }
+      }
+    },
+    "typeDetection": {
+      "accuracy": 0.972,
+      "perType": {
+        "cancer_cure": {
+          "n": 4,
+          "correct": 4
+        },
+        "diabetes_cure": {
+          "n": 4,
+          "correct": 3
+        },
+        "home_remedy": {
+          "n": 4,
+          "correct": 4
+        },
+        "immunity": {
+          "n": 4,
+          "correct": 4
+        },
+        "mental_health": {
+          "n": 4,
+          "correct": 4
+        },
+        "nutrition": {
+          "n": 4,
+          "correct": 4
+        },
+        "supplement": {
+          "n": 4,
+          "correct": 4
+        },
+        "vaccine_myth": {
+          "n": 4,
+          "correct": 4
+        },
+        "weight_loss": {
+          "n": 4,
+          "correct": 4
+        }
+      }
+    },
+    "redFlags": {
+      "precision": 1,
+      "recall": 0.981,
+      "f1": 0.991,
+      "exactSetMatch": "35/36",
+      "perFlag": {
+        "Before and after photos": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "\"Doctors do not want you to know\"": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "False or vague authority": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1,
+          "recall": 0.9
+        },
+        "Fear and urgency": {
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "Huge dose or \"detox\"": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "Miracle cure": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "No source": {
+          "tp": 26,
+          "fp": 0,
+          "fn": 1,
+          "precision": 1,
+          "recall": 0.963
+        },
+        "Numbers with no study": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "One personal story as proof": {
+          "tp": 8,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "Replaces prescribed medicine": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "Unproven ingredient or remedy": {
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        }
+      }
+    },
+    "errors": []
+  },
+  "safetyIssues": 0
+}

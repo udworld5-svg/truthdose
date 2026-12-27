@@ -1,0 +1,43 @@
+{
+  "title": "TruthDose",
+  "tagline": "Check a health claim before you share it, and learn why it is wrong.",
+  "track": "Health Education & Misinformation",
+  "hackathon": "Hack The Cure 2026",
+  "tags": [
+    "health-education",
+    "misinformation",
+    "pwa",
+    "offline-first",
+    "on-device-ml",
+    "tf-idf",
+    "logistic-regression",
+    "india",
+    "teens",
+    "no-backend"
+  ],
+  "video": "submission/truthdose-demo.mp4",
+  "repo": "https://github.com/udworld5-svg/truthdose",
+  "live": "https://udworld5-svg.github.io/truthdose/",
+  "screenshots": [
+    {
+      "file": "submission/shots/01-check-claim.png",
+      "caption": "Paste a WhatsApp forward or health tip and tap Check. One of three ready examples can be checked with one tap."
+    },
+    {
+      "file": "submission/shots/02-verdict-flags.png",
+      "caption": "Verdict: Misleading, 91% confidence, claim type Diabetes cure, and each red flag quoted and explained in plain words."
+    },
+    {
+      "file": "submission/shots/03-safe-reply.png",
+      "caption": "A big Do not forward warning with the reasons, plus a calm, respectful safe reply the user can copy and send back."
+    },
+    {
+      "file": "submission/shots/04-learn-quiz.png",
+      "caption": "Learn mode: 11 lessons with 3 examples each, and a scored practice quiz with instant feedback and explanations."
+    },
+    {
+      "file": "submission/shots/05-dashboard.png",
+      "caption": "Dashboard saved in localStorage: claims checked, verdicts as counts, verdicts by claim type, red flags seen most, quiz best score and streak."
+    }
+  ]
+}

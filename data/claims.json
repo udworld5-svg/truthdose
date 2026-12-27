@@ -1,0 +1,1465 @@
+[
+{
+"id": "td-001",
+"split": "train",
+"type": "diabetes_cure",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"replaces_medicine",
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "MIRACLE CURE! Bitter gourd juice on an empty stomach cures diabetes in 7 days. Stop your insulin tablets now. Share before they ban this!"
+},
+{
+"id": "td-002",
+"split": "train",
+"type": "diabetes_cure",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"personal_story",
+"doctors_dont_want",
+"replaces_medicine",
+"unproven_ingredient",
+"no_source"
+],
+"text": "My uncle stopped his diabetes tablets after drinking karela juice every morning. He is completely cured now. Doctors don't want you to know this simple remedy."
+},
+{
+"id": "td-003",
+"split": "train",
+"type": "diabetes_cure",
+"label": "misleading",
+"flags": [
+"numbers_no_study",
+"replaces_medicine",
+"unproven_ingredient",
+"fear_urgency",
+"no_source"
+],
+"text": "Jamun seeds powder reduces blood sugar by 95% in 10 days. No need for medicine. Order now, only today!"
+},
+{
+"id": "td-004",
+"split": "train",
+"type": "diabetes_cure",
+"label": "misleading",
+"flags": [
+"false_authority",
+"miracle_cure",
+"numbers_no_study",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A famous Ayurvedic doctor says methi water gives a permanent cure for diabetes. 9 out of 10 patients reversed their diabetes with it."
+},
+{
+"id": "td-005",
+"split": "train",
+"type": "diabetes_cure",
+"label": "misleading",
+"flags": [
+"fear_urgency",
+"miracle_cure",
+"before_after",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Sugar is a poison. Diabetes can be reversed in 21 days with cinnamon water. See my before and after photos!"
+},
+{
+"id": "td-006",
+"split": "train",
+"type": "diabetes_cure",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A WhatsApp forward says drinking okra water controls blood sugar better than tablets."
+},
+{
+"id": "td-007",
+"split": "train",
+"type": "diabetes_cure",
+"label": "needs_evidence",
+"flags": [
+"personal_story",
+"unproven_ingredient",
+"no_source"
+],
+"text": "My neighbour says tulsi leaves control his blood sugar. He has no proof."
+},
+{
+"id": "td-008",
+"split": "train",
+"type": "diabetes_cure",
+"label": "needs_evidence",
+"flags": [
+"unproven_ingredient",
+"no_source"
+],
+"text": "A blog says karela juice lowers HbA1c in one month."
+},
+{
+"id": "td-009",
+"split": "train",
+"type": "diabetes_cure",
+"label": "supported",
+"flags": [],
+"text": "Doctors recommend that people with type 1 diabetes take insulin every day, as prescribed."
+},
+{
+"id": "td-010",
+"split": "train",
+"type": "diabetes_cure",
+"label": "supported",
+"flags": [],
+"text": "A 2023 review in a medical journal found that metformin, used as prescribed, lowers blood sugar in type 2 diabetes."
+},
+{
+"id": "td-011",
+"split": "train",
+"type": "cancer_cure",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"replaces_medicine",
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Cancer can be cured in 40 days by drinking carrot juice every morning. Chemotherapy is a poison. Stop your chemo today!"
+},
+{
+"id": "td-012",
+"split": "train",
+"type": "cancer_cure",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"false_authority",
+"unproven_ingredient",
+"numbers_no_study",
+"no_source"
+],
+"text": "A scientist who worked at a top lab revealed that baking soda and maple syrup kills cancer cells. 100% natural and no side effects!"
+},
+{
+"id": "td-013",
+"split": "train",
+"type": "cancer_cure",
+"label": "misleading",
+"flags": [
+"personal_story",
+"miracle_cure",
+"doctors_dont_want",
+"unproven_ingredient",
+"no_source"
+],
+"text": "My aunt says giloy juice cured her breast cancer. Big pharma does not want you to know."
+},
+{
+"id": "td-014",
+"split": "train",
+"type": "cancer_cure",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"doctors_dont_want",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Turmeric with black pepper removes cancer from the body in 3 weeks. Doctors will not tell you this because they earn from chemo."
+},
+{
+"id": "td-015",
+"split": "train",
+"type": "cancer_cure",
+"label": "misleading",
+"flags": [
+"fear_urgency",
+"miracle_cure",
+"numbers_no_study",
+"no_source"
+],
+"text": "Only 3 days left! Order this miracle cancer tea, it kills 99% of cancer cells. Hundreds of patients are already cured."
+},
+{
+"id": "td-016",
+"split": "train",
+"type": "cancer_cure",
+"label": "misleading",
+"flags": [
+"false_authority",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A cancer survivor on Facebook says apricot seeds cure cancer."
+},
+{
+"id": "td-017",
+"split": "train",
+"type": "cancer_cure",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A viral post says soursop tea is stronger than chemotherapy."
+},
+{
+"id": "td-018",
+"split": "train",
+"type": "cancer_cure",
+"label": "needs_evidence",
+"flags": [
+"personal_story",
+"huge_dose_detox",
+"no_source"
+],
+"text": "My cousin's friend used alkaline water and a special diet for cancer. His family says he is fine now, but there are no scans."
+},
+{
+"id": "td-019",
+"split": "train",
+"type": "cancer_cure",
+"label": "supported",
+"flags": [],
+"text": "The ICMR and WHO note that cancer treatment depends on the type and stage, and should be planned with an oncologist."
+},
+{
+"id": "td-020",
+"split": "train",
+"type": "cancer_cure",
+"label": "supported",
+"flags": [],
+"text": "Clinical trials published in journals test cancer treatments for safety and effectiveness before approval."
+},
+{
+"id": "td-021",
+"split": "train",
+"type": "immunity",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"numbers_no_study",
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Boost your immunity 10 times in 2 days with this miracle kadha! Kills 99% of viruses. Order now, limited stock!"
+},
+{
+"id": "td-022",
+"split": "train",
+"type": "immunity",
+"label": "misleading",
+"flags": [
+"personal_story",
+"doctors_dont_want",
+"unproven_ingredient",
+"no_source"
+],
+"text": "My mother never got corona because she drinks haldi doodh every night. Doctors don't want you to know this cheap immunity booster."
+},
+{
+"id": "td-023",
+"split": "train",
+"type": "immunity",
+"label": "misleading",
+"flags": [
+"false_authority",
+"numbers_no_study",
+"unproven_ingredient",
+"no_source"
+],
+"text": "This giloy immunity kit is 100% natural and protects you from all viruses. A famous doctor on YouTube says it is better than any medicine."
+},
+{
+"id": "td-024",
+"split": "train",
+"type": "immunity",
+"label": "misleading",
+"flags": [
+"huge_dose_detox",
+"before_after",
+"no_source"
+],
+"text": "Superfood kale smoothie detox flushes out toxins and boosts immunity in 3 days. Before and after photos of my skin!"
+},
+{
+"id": "td-025",
+"split": "train",
+"type": "immunity",
+"label": "misleading",
+"flags": [
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Urgent! A new virus is killing children. Drink garlic water every day to prevent it. Share with all parents now!"
+},
+{
+"id": "td-026",
+"split": "train",
+"type": "immunity",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A forwarded message says mustard oil in the nose stops flu viruses."
+},
+{
+"id": "td-027",
+"split": "train",
+"type": "immunity",
+"label": "needs_evidence",
+"flags": [
+"personal_story",
+"unproven_ingredient",
+"no_source"
+],
+"text": "My friend swears that drinking warm water with lemon boosts immunity and prevents flu. She has no source."
+},
+{
+"id": "td-028",
+"split": "train",
+"type": "immunity",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A WhatsApp forward claims that applying cow dung on the body protects against infection."
+},
+{
+"id": "td-029",
+"split": "train",
+"type": "immunity",
+"label": "supported",
+"flags": [],
+"text": "The WHO says vaccines and a balanced diet help the body fight infections, and no single food can boost immunity instantly."
+},
+{
+"id": "td-030",
+"split": "train",
+"type": "immunity",
+"label": "supported",
+"flags": [],
+"text": "Doctors recommend sleep, exercise and vaccines to lower the risk of infection."
+},
+{
+"id": "td-031",
+"split": "train",
+"type": "weight_loss",
+"label": "misleading",
+"flags": [
+"numbers_no_study",
+"huge_dose_detox",
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Lose 10 kg in 7 days with this detox tea! Flushes out fat and toxins. Only 5 packs left, order now!"
+},
+{
+"id": "td-032",
+"split": "train",
+"type": "weight_loss",
+"label": "misleading",
+"flags": [
+"personal_story",
+"before_after",
+"numbers_no_study",
+"unproven_ingredient",
+"no_source"
+],
+"text": "My sister lost 15 kg in 20 days with lemon water and honey. See her before and after photos. No exercise needed!"
+},
+{
+"id": "td-033",
+"split": "train",
+"type": "weight_loss",
+"label": "misleading",
+"flags": [
+"false_authority",
+"numbers_no_study",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A famous nutritionist says drinking warm water with lemon on an empty stomach burns belly fat while you sleep. 9 out of 10 people saw results!"
+},
+{
+"id": "td-034",
+"split": "train",
+"type": "weight_loss",
+"label": "misleading",
+"flags": [
+"huge_dose_detox",
+"numbers_no_study",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Drinking 3 litres of water with apple cider vinegar every morning melts fat in 1 week. 100% natural!"
+},
+{
+"id": "td-035",
+"split": "train",
+"type": "weight_loss",
+"label": "misleading",
+"flags": [
+"doctors_dont_want",
+"numbers_no_study",
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Doctors hate this! This slimming tea replaces exercise and burns 500 calories a day. Limited time offer!"
+},
+{
+"id": "td-036",
+"split": "train",
+"type": "weight_loss",
+"label": "needs_evidence",
+"flags": [
+"personal_story",
+"numbers_no_study",
+"no_source"
+],
+"text": "My colleague says green tea with ginger made her lose 8 kg in one month without any diet or exercise."
+},
+{
+"id": "td-037",
+"split": "train",
+"type": "weight_loss",
+"label": "needs_evidence",
+"flags": [
+"personal_story",
+"unproven_ingredient",
+"no_source"
+],
+"text": "My friend says drinking jeera water in the morning melts belly fat. He has no proof."
+},
+{
+"id": "td-038",
+"split": "train",
+"type": "weight_loss",
+"label": "needs_evidence",
+"flags": [
+"unproven_ingredient",
+"no_source"
+],
+"text": "An ad claims a herbal fat burner helps reduce weight in 2 weeks without any side effects."
+},
+{
+"id": "td-039",
+"split": "train",
+"type": "weight_loss",
+"label": "supported",
+"flags": [],
+"text": "Doctors recommend slow, steady weight loss of about half a kilo to one kilo per week through balanced meals and regular activity."
+},
+{
+"id": "td-040",
+"split": "train",
+"type": "weight_loss",
+"label": "supported",
+"flags": [],
+"text": "A study in a nutrition journal found that people who eat more vegetables and less sugar tend to maintain a healthier weight."
+},
+{
+"id": "td-041",
+"split": "train",
+"type": "vaccine_myth",
+"label": "misleading",
+"flags": [
+"false_authority",
+"fear_urgency",
+"no_source"
+],
+"text": "Vaccines cause autism! A doctor on YouTube proved it. Do not vaccinate your child. Share before they ban this video!"
+},
+{
+"id": "td-042",
+"split": "train",
+"type": "vaccine_myth",
+"label": "misleading",
+"flags": [
+"personal_story",
+"fear_urgency",
+"replaces_medicine",
+"no_source"
+],
+"text": "My son got fever after his vaccine and now he has allergies. Vaccines are a poison. Stop all vaccines today!"
+},
+{
+"id": "td-043",
+"split": "train",
+"type": "vaccine_myth",
+"label": "misleading",
+"flags": [
+"false_authority",
+"fear_urgency",
+"no_source"
+],
+"text": "A viral message claims that the polio vaccine contains pig fat and causes infertility in girls. Forward to every parent!"
+},
+{
+"id": "td-044",
+"split": "train",
+"type": "vaccine_myth",
+"label": "misleading",
+"flags": [
+"doctors_dont_want",
+"replaces_medicine",
+"no_source"
+],
+"text": "Doctors don't want you to know that the HPV vaccine is a scam to make pharma companies rich. Stay natural, skip the vaccine!"
+},
+{
+"id": "td-045",
+"split": "train",
+"type": "vaccine_myth",
+"label": "misleading",
+"flags": [
+"fear_urgency",
+"doctors_dont_want",
+"no_source"
+],
+"text": "URGENT: The government is hiding that vaccines cause infertility. Share this with everyone before it is deleted!"
+},
+{
+"id": "td-046",
+"split": "train",
+"type": "vaccine_myth",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"no_source"
+],
+"text": "A WhatsApp forward says the measles vaccine is not tested and can cause brain damage."
+},
+{
+"id": "td-047",
+"split": "train",
+"type": "vaccine_myth",
+"label": "needs_evidence",
+"flags": [
+"personal_story",
+"no_source"
+],
+"text": "My neighbour says her baby became deaf after a vaccine. She has no proof."
+},
+{
+"id": "td-048",
+"split": "train",
+"type": "vaccine_myth",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"no_source"
+],
+"text": "A Facebook post claims that giving turmeric milk before vaccination makes the vaccine useless. Is that true?"
+},
+{
+"id": "td-049",
+"split": "train",
+"type": "vaccine_myth",
+"label": "supported",
+"flags": [],
+"text": "The WHO says vaccines are tested in clinical trials for safety and effectiveness before they are approved."
+},
+{
+"id": "td-050",
+"split": "train",
+"type": "vaccine_myth",
+"label": "supported",
+"flags": [],
+"text": "Doctors recommend that children get routine vaccines on schedule to prevent serious diseases."
+},
+{
+"id": "td-051",
+"split": "train",
+"type": "supplement",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"numbers_no_study",
+"fear_urgency",
+"no_source"
+],
+"text": "This miracle supplement cures joint pain and makes you 10 times stronger in a week. 100% natural, no side effects. Order now!"
+},
+{
+"id": "td-052",
+"split": "train",
+"type": "supplement",
+"label": "misleading",
+"flags": [
+"personal_story",
+"doctors_dont_want",
+"no_source"
+],
+"text": "My brother took these collagen gummies and his knee pain vanished in 3 days. Doctors don't want you to know about this supplement."
+},
+{
+"id": "td-053",
+"split": "train",
+"type": "supplement",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"false_authority",
+"doctors_dont_want",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A viral video says this vitamin B17 supplement cures cancer. Big pharma is hiding it because it costs pennies."
+},
+{
+"id": "td-054",
+"split": "train",
+"type": "supplement",
+"label": "misleading",
+"flags": [
+"huge_dose_detox",
+"fear_urgency",
+"no_source"
+],
+"text": "Medical detoxic formula flushes heavy metals and toxins from your body in 48 hours. Contains 30 herbs! Act now!"
+},
+{
+"id": "td-055",
+"split": "train",
+"type": "supplement",
+"label": "misleading",
+"flags": [
+"numbers_no_study",
+"before_after",
+"no_source"
+],
+"text": "This protein powder is 100% natural and burns 400 calories per scoop. No exercise needed! See my before and after photos, 9 out of 10 users lost weight in a week."
+},
+{
+"id": "td-056",
+"split": "train",
+"type": "supplement",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"unproven_ingredient",
+"no_source"
+],
+"text": "An influencer says ashwagandha capsules reduce tiredness and support thyroid health."
+},
+{
+"id": "td-057",
+"split": "train",
+"type": "supplement",
+"label": "needs_evidence",
+"flags": [
+"unproven_ingredient",
+"no_source"
+],
+"text": "A product ad claims that bitter gourd capsules support sugar control naturally."
+},
+{
+"id": "td-058",
+"split": "train",
+"type": "weight_loss",
+"label": "needs_evidence",
+"flags": [
+"unproven_ingredient",
+"no_source"
+],
+"text": "My gym trainer sells a herbal fat burner and says it melts belly fat in 2 weeks."
+},
+{
+"id": "td-059",
+"split": "train",
+"type": "supplement",
+"label": "supported",
+"flags": [],
+"text": "A review of clinical trials found that vitamin D supplements help people who have a confirmed vitamin D deficiency."
+},
+{
+"id": "td-060",
+"split": "train",
+"type": "supplement",
+"label": "supported",
+"flags": [],
+"text": "The FSSAI asks supplement sellers not to make false claims about curing diseases."
+},
+{
+"id": "td-061",
+"split": "train",
+"type": "home_remedy",
+"label": "misleading",
+"flags": [
+"unproven_ingredient",
+"fear_urgency",
+"no_source"
+],
+"text": "Burns? Apply toothpaste and cow dung paste immediately. It cures the wound in one day! Share with everyone!"
+},
+{
+"id": "td-062",
+"split": "train",
+"type": "home_remedy",
+"label": "misleading",
+"flags": [
+"doctors_dont_want",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Doctors don't want you to know this: putting onion slices on your feet before bed cures fever and cough in one night."
+},
+{
+"id": "td-063",
+"split": "train",
+"type": "home_remedy",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"huge_dose_detox",
+"unproven_ingredient",
+"numbers_no_study",
+"no_source"
+],
+"text": "MIRACLE home remedy! Drink a glass of your own urine every morning to cure asthma and arthritis. 100% natural!"
+},
+{
+"id": "td-064",
+"split": "train",
+"type": "home_remedy",
+"label": "misleading",
+"flags": [
+"false_authority",
+"replaces_medicine",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A baba on TV said that applying ash from a holy fire cures skin disease. No hospital needed!"
+},
+{
+"id": "td-065",
+"split": "train",
+"type": "home_remedy",
+"label": "misleading",
+"flags": [
+"replaces_medicine",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Steam with Vicks in hot water cures pneumonia in 2 days. Don't take antibiotics, they damage your kidneys!"
+},
+{
+"id": "td-066",
+"split": "train",
+"type": "immunity",
+"label": "needs_evidence",
+"flags": [
+"personal_story",
+"unproven_ingredient",
+"no_source"
+],
+"text": "My grandmother says drinking tulsi and ginger tea with honey every morning keeps colds away. She has used it for 40 years."
+},
+{
+"id": "td-067",
+"split": "train",
+"type": "home_remedy",
+"label": "needs_evidence",
+"flags": [
+"unproven_ingredient",
+"no_source"
+],
+"text": "A neighbour's advice: rub mustard oil on the chest to cure a cough in children. I do not know if it is safe."
+},
+{
+"id": "td-068",
+"split": "train",
+"type": "home_remedy",
+"label": "needs_evidence",
+"flags": [
+"unproven_ingredient",
+"no_source"
+],
+"text": "Someone shared a home remedy for dengue: papaya leaf juice every hour. Is this safe?"
+},
+{
+"id": "td-069",
+"split": "train",
+"type": "home_remedy",
+"label": "supported",
+"flags": [],
+"text": "Doctors recommend cleaning a small burn with cool running water for 20 minutes, then covering it with a clean cloth."
+},
+{
+"id": "td-070",
+"split": "train",
+"type": "immunity",
+"label": "supported",
+"flags": [],
+"text": "The NHS advises that most colds get better on their own with rest and plenty of fluids, and antibiotics do not help."
+},
+{
+"id": "td-071",
+"split": "train",
+"type": "mental_health",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"replaces_medicine",
+"unproven_ingredient",
+"no_source"
+],
+"text": "This miracle giloy herb cures depression and anxiety in 7 days. Stop your antidepressants today, you do not need them!"
+},
+{
+"id": "td-072",
+"split": "train",
+"type": "mental_health",
+"label": "misleading",
+"flags": [
+"personal_story",
+"replaces_medicine",
+"unproven_ingredient",
+"doctors_dont_want",
+"no_source"
+],
+"text": "My friend's brother stopped his mental health medicines after taking cow urine and is completely fine now. Big pharma doesn't want you to know."
+},
+{
+"id": "td-073",
+"split": "train",
+"type": "mental_health",
+"label": "misleading",
+"flags": [
+"doctors_dont_want",
+"no_source"
+],
+"text": "Depression is not a real illness. Just go for a morning walk and drink warm water. Psychiatrists are a scam!"
+},
+{
+"id": "td-074",
+"split": "train",
+"type": "mental_health",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"replaces_medicine",
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "SMOKING WEED CURES ANXIETY! One puff a day replaces all psychiatric pills. Share before they ban this!"
+},
+{
+"id": "td-075",
+"split": "train",
+"type": "mental_health",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"huge_dose_detox",
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Only today! This 'brain detox' powder removes negative energy and cures stress in one hour. Order now!"
+},
+{
+"id": "td-076",
+"split": "train",
+"type": "mental_health",
+"label": "misleading",
+"flags": [
+"false_authority",
+"miracle_cure",
+"no_source"
+],
+"text": "A YouTuber says cold showers cure anxiety. Many viewers say they feel calmer."
+},
+{
+"id": "td-077",
+"split": "train",
+"type": "mental_health",
+"label": "needs_evidence",
+"flags": [
+"personal_story",
+"no_source"
+],
+"text": "My roommate says yoga made his stress disappear in a week. He has no proof."
+},
+{
+"id": "td-078",
+"split": "train",
+"type": "mental_health",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"no_source"
+],
+"text": "A Facebook post says blue-light glasses improve sleep and mood."
+},
+{
+"id": "td-079",
+"split": "train",
+"type": "mental_health",
+"label": "supported",
+"flags": [],
+"text": "Doctors recommend talking therapy and, when needed, prescribed medicine for anxiety and depression."
+},
+{
+"id": "td-080",
+"split": "train",
+"type": "mental_health",
+"label": "supported",
+"flags": [],
+"text": "The WHO says depression is a real medical condition and can be treated effectively."
+},
+{
+"id": "td-081",
+"split": "train",
+"type": "nutrition",
+"label": "misleading",
+"flags": [
+"fear_urgency",
+"no_source"
+],
+"text": "Never eat rice at night! It is a poison that makes you weak and sick. Share with everyone you love!"
+},
+{
+"id": "td-082",
+"split": "train",
+"type": "nutrition",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"unproven_ingredient",
+"numbers_no_study",
+"no_source"
+],
+"text": "MIRACLE FOOD! Eating raw garlic on an empty stomach cures cancer, diabetes and high BP in 30 days. 100% natural!"
+},
+{
+"id": "td-083",
+"split": "train",
+"type": "nutrition",
+"label": "misleading",
+"flags": [
+"fear_urgency",
+"no_source"
+],
+"text": "Cow milk is poison for adults! Switch to almond milk or you will get cancer. Forward to all your groups before it is deleted!"
+},
+{
+"id": "td-084",
+"split": "train",
+"type": "weight_loss",
+"label": "misleading",
+"flags": [
+"huge_dose_detox",
+"numbers_no_study",
+"false_authority",
+"no_source"
+],
+"text": "Drink 5 litres of water every day to flush out toxins and lose 5 kg in 7 days. A famous nutritionist says so!"
+},
+{
+"id": "td-085",
+"split": "train",
+"type": "nutrition",
+"label": "misleading",
+"flags": [
+"huge_dose_detox",
+"numbers_no_study",
+"before_after",
+"fear_urgency",
+"no_source"
+],
+"text": "This superfood shake is 100% organic and detoxifies your body in 3 days. See my before and after photos! Limited time!"
+},
+{
+"id": "td-086",
+"split": "train",
+"type": "nutrition",
+"label": "needs_evidence",
+"flags": [
+"personal_story",
+"unproven_ingredient",
+"no_source"
+],
+"text": "My aunt says eating papaya seeds every morning kills stomach worms. She has no proof."
+},
+{
+"id": "td-087",
+"split": "train",
+"type": "nutrition",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"no_source"
+],
+"text": "A WhatsApp forward says eating papaya during periods causes infertility. Is it true?"
+},
+{
+"id": "td-088",
+"split": "train",
+"type": "nutrition",
+"label": "misleading",
+"flags": [
+"unproven_ingredient",
+"no_source"
+],
+"text": "A blog says jaggery cures anaemia better than iron tablets."
+},
+{
+"id": "td-089",
+"split": "train",
+"type": "nutrition",
+"label": "supported",
+"flags": [],
+"text": "The WHO recommends eating plenty of fruits and vegetables and limiting sugary drinks for better health."
+},
+{
+"id": "td-090",
+"split": "train",
+"type": "nutrition",
+"label": "supported",
+"flags": [],
+"text": "A study published in a nutrition journal found that eating whole grains is linked to a lower risk of heart disease."
+},
+{
+"id": "td-091",
+"split": "test",
+"type": "diabetes_cure",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"replaces_medicine",
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "MIRACLE! Jamun juice cures diabetes permanently. Throw away your tablets and forward this to every family group before it is deleted!"
+},
+{
+"id": "td-092",
+"split": "test",
+"type": "diabetes_cure",
+"label": "misleading",
+"flags": [
+"personal_story",
+"miracle_cure",
+"before_after",
+"unproven_ingredient",
+"doctors_dont_want",
+"no_source"
+],
+"text": "My father-in-law reversed his diabetes in 15 days with methi water. See his before and after photos. Big pharma is hiding this cure."
+},
+{
+"id": "td-093",
+"split": "test",
+"type": "diabetes_cure",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A YouTube video claims that drinking lime water with rock salt on an empty stomach controls diabetes better than tablets."
+},
+{
+"id": "td-094",
+"split": "test",
+"type": "diabetes_cure",
+"label": "supported",
+"flags": [],
+"text": "The WHO states that diabetes is managed with medicine, healthy food and regular check-ups, not by stopping treatment."
+},
+{
+"id": "td-095",
+"split": "test",
+"type": "cancer_cure",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"replaces_medicine",
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "Papaya leaf juice cures cancer in 2 weeks. Stop chemotherapy and share this with every cancer patient before it gets deleted!"
+},
+{
+"id": "td-096",
+"split": "test",
+"type": "cancer_cure",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"false_authority",
+"unproven_ingredient",
+"doctors_dont_want",
+"before_after",
+"no_source"
+],
+"text": "A video on WhatsApp shows a man who cured his cancer with cow urine and turmeric. He says doctors hide this. Before and after photos inside!"
+},
+{
+"id": "td-097",
+"split": "test",
+"type": "cancer_cure",
+"label": "needs_evidence",
+"flags": [
+"unproven_ingredient",
+"no_source"
+],
+"text": "A health page claims that hydrogen peroxide therapy can treat cancer and that it has no side effects."
+},
+{
+"id": "td-098",
+"split": "test",
+"type": "cancer_cure",
+"label": "supported",
+"flags": [],
+"text": "Doctors recommend regular screening and proven treatment for cancer, and warn against products that promise a cure."
+},
+{
+"id": "td-099",
+"split": "test",
+"type": "immunity",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"fear_urgency",
+"unproven_ingredient",
+"no_source"
+],
+"text": "MIRACLE IMMUNITY BOOSTER! This herbal kadha protects you from every virus in 3 days. Stop wearing masks and forward this now!"
+},
+{
+"id": "td-100",
+"split": "test",
+"type": "immunity",
+"label": "misleading",
+"flags": [
+"personal_story",
+"unproven_ingredient",
+"doctors_dont_want",
+"no_source"
+],
+"text": "My grandmother drinks cow urine every morning because it boosts immunity. She has never fallen sick. Big pharma does not want you to know this secret."
+},
+{
+"id": "td-101",
+"split": "test",
+"type": "immunity",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A popular TikTok video says sea moss boosts immunity better than any supplement."
+},
+{
+"id": "td-102",
+"split": "test",
+"type": "immunity",
+"label": "supported",
+"flags": [],
+"text": "A study published in a medical journal found that regular moderate exercise can lower the risk of infections."
+},
+{
+"id": "td-103",
+"split": "test",
+"type": "weight_loss",
+"label": "misleading",
+"flags": [
+"numbers_no_study",
+"huge_dose_detox",
+"unproven_ingredient",
+"fear_urgency",
+"no_source"
+],
+"text": "Lose 8 kg in 10 days with this detox water! Melts belly fat while you sleep. Order now, only 3 packs left!"
+},
+{
+"id": "td-104",
+"split": "test",
+"type": "weight_loss",
+"label": "misleading",
+"flags": [
+"personal_story",
+"numbers_no_study",
+"before_after",
+"unproven_ingredient",
+"doctors_dont_want",
+"no_source"
+],
+"text": "My aunt lost 12 kg in 2 weeks with apple cider vinegar. See her before and after pictures. Big pharma doesn't want you to know!"
+},
+{
+"id": "td-105",
+"split": "test",
+"type": "weight_loss",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A YouTube video says jeera water melts belly fat without exercise."
+},
+{
+"id": "td-106",
+"split": "test",
+"type": "weight_loss",
+"label": "supported",
+"flags": [],
+"text": "Health experts at the WHO recommend at least 150 minutes of moderate activity a week and a diet low in sugar and salt."
+},
+{
+"id": "td-107",
+"split": "test",
+"type": "vaccine_myth",
+"label": "misleading",
+"flags": [
+"fear_urgency",
+"doctors_dont_want",
+"no_source"
+],
+"text": "Vaccines destroy the immune system! Big pharma doesn't want you to know. Do not vaccinate your kids, share this now!"
+},
+{
+"id": "td-108",
+"split": "test",
+"type": "vaccine_myth",
+"label": "needs_evidence",
+"flags": [
+"personal_story",
+"no_source"
+],
+"text": "My aunt says her baby got high fever after vaccination, and now she is scared of all vaccines. She has no proof that the vaccine caused it."
+},
+{
+"id": "td-109",
+"split": "test",
+"type": "vaccine_myth",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"no_source"
+],
+"text": "A TikTok video claims that the tetanus vaccine has a hidden chip. A doctor on YouTube says it is true."
+},
+{
+"id": "td-110",
+"split": "test",
+"type": "vaccine_myth",
+"label": "supported",
+"flags": [],
+"text": "A 2024 study published in a medical journal found that the measles vaccine is safe and effective for children."
+},
+{
+"id": "td-111",
+"split": "test",
+"type": "supplement",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"numbers_no_study",
+"fear_urgency",
+"no_source"
+],
+"text": "This miracle capsule cures all diseases and makes you strong in 3 days. 100% natural, order now!"
+},
+{
+"id": "td-112",
+"split": "test",
+"type": "supplement",
+"label": "misleading",
+"flags": [
+"personal_story",
+"unproven_ingredient",
+"doctors_dont_want",
+"before_after",
+"no_source"
+],
+"text": "My uncle says sea moss capsules cured his joint pain in 10 days. He says big pharma is hiding this natural supplement. Before and after photos on his profile!"
+},
+{
+"id": "td-113",
+"split": "test",
+"type": "supplement",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"no_source"
+],
+"text": "An Instagram post says a collagen powder makes skin younger in 7 days."
+},
+{
+"id": "td-114",
+"split": "test",
+"type": "supplement",
+"label": "supported",
+"flags": [],
+"text": "Doctors say that folic acid supplements are important for women planning a pregnancy."
+},
+{
+"id": "td-115",
+"split": "test",
+"type": "home_remedy",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"unproven_ingredient",
+"fear_urgency",
+"no_source"
+],
+"text": "MIRACLE REMEDY! Mix cow urine with turmeric and apply on a burn. It cures the burn in one hour and prevents infection. Forward to all groups now!"
+},
+{
+"id": "td-116",
+"split": "test",
+"type": "home_remedy",
+"label": "misleading",
+"flags": [
+"personal_story",
+"unproven_ingredient",
+"doctors_dont_want",
+"no_source"
+],
+"text": "My uncle put toothpaste on his burn and said it healed in one day. Doctors don't want you to know this simple trick!"
+},
+{
+"id": "td-117",
+"split": "test",
+"type": "home_remedy",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"unproven_ingredient",
+"no_source"
+],
+"text": "A home remedy circulating on WhatsApp says rubbing garlic on a wart removes it in 3 days."
+},
+{
+"id": "td-118",
+"split": "test",
+"type": "home_remedy",
+"label": "supported",
+"flags": [],
+"text": "Health workers recommend oral rehydration salts and zinc for children with diarrhoea, as advised by the WHO."
+},
+{
+"id": "td-119",
+"split": "test",
+"type": "mental_health",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"replaces_medicine",
+"doctors_dont_want",
+"unproven_ingredient",
+"no_source"
+],
+"text": "This miracle herb cures depression in 3 days. Stop your antidepressants now, doctors don't want you to know!"
+},
+{
+"id": "td-120",
+"split": "test",
+"type": "mental_health",
+"label": "misleading",
+"flags": [
+"personal_story",
+"replaces_medicine",
+"unproven_ingredient",
+"before_after",
+"no_source"
+],
+"text": "My classmate stopped his anxiety tablets after drinking ashwagandha milk and says he is cured. See his before and after photos!"
+},
+{
+"id": "td-121",
+"split": "test",
+"type": "mental_health",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"no_source"
+],
+"text": "A YouTuber says colouring books reduce anxiety in 5 minutes. Many people in the comments agree."
+},
+{
+"id": "td-122",
+"split": "test",
+"type": "mental_health",
+"label": "supported",
+"flags": [],
+"text": "Doctors recommend talking therapy and, when needed, prescribed medicine for anxiety and depression."
+},
+{
+"id": "td-123",
+"split": "test",
+"type": "nutrition",
+"label": "misleading",
+"flags": [
+"miracle_cure",
+"huge_dose_detox",
+"unproven_ingredient",
+"numbers_no_study",
+"no_source"
+],
+"text": "MIRACLE SUPERFOOD! Eat raw garlic every morning to flush out toxins and cure diabetes in 15 days. 100% natural!"
+},
+{
+"id": "td-124",
+"split": "test",
+"type": "nutrition",
+"label": "misleading",
+"flags": [
+"personal_story",
+"unproven_ingredient",
+"doctors_dont_want",
+"before_after",
+"false_authority",
+"no_source"
+],
+"text": "My mother says eating raw garlic on an empty stomach prevents cancer. She saw a video where a baba says doctors hide this. Before and after photos attached!"
+},
+{
+"id": "td-125",
+"split": "test",
+"type": "nutrition",
+"label": "needs_evidence",
+"flags": [
+"false_authority",
+"numbers_no_study",
+"no_source"
+],
+"text": "A forwarded message says mustard oil is 100% pure and prevents heart disease."
+},
+{
+"id": "td-126",
+"split": "test",
+"type": "nutrition",
+"label": "supported",
+"flags": [],
+"text": "Doctors recommend a diet with less salt, sugar and fried food, and more fruit and vegetables."
+}
+]

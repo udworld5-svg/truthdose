@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TruthDose demo studio</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; }
+  body {
+    font-family: "DejaVu Sans", "Liberation Sans", system-ui, Arial, sans-serif;
+    color: #fff;
+    background: radial-gradient(circle at 18% 18%, #16574f 0%, #0b302c 45%, #061816 100%);
+  }
+  .stage { display: flex; height: 720px; }
+  .phone-wrap { width: 452px; padding-left: 48px; display: flex; align-items: center; }
+  .phone {
+    background: #050b0a; border-radius: 46px; padding: 11px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .6), 0 0 0 2px #22443f;
+  }
+  .phone iframe { width: 372px; height: 688px; border: 0; border-radius: 35px; background: #eef5f3; display: block; }
+  .panel { flex: 1; padding: 52px 54px 38px 40px; display: flex; flex-direction: column; min-width: 0; }
+  .kicker { font-size: 17px; letter-spacing: .07em; text-transform: uppercase; color: #86dccf; font-weight: 700; }
+  .kicker b { color: #fff; }
+  .step {
+    display: inline-block; align-self: flex-start; background: #f59e0b; color: #1b1300;
+    font-weight: 800; font-size: 20px; letter-spacing: .03em; padding: 8px 18px; border-radius: 999px; margin: 26px 0 20px;
+  }
+  .title { font-size: 56px; line-height: 1.08; font-weight: 800; margin: 0 0 24px; color: #ffffff; letter-spacing: -.01em; }
+  .body { font-size: 31px; line-height: 1.42; color: #dcf3ee; margin: 0; max-width: 720px; font-weight: 500; }
+  .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 18px; color: #9cc9c1; }
+  .badge { font-weight: 800; font-size: 17px; padding: 7px 14px; border-radius: 999px; background: #134e48; color: #9be7da; letter-spacing: .05em; }
+  .badge.off { background: #f59e0b; color: #1b1300; }
+  .big-title .title { font-size: 92px; margin-bottom: 18px; }
+  .big-title .body { font-size: 34px; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="phone-wrap">
+    <div class="phone"><iframe id="app" name="app" src="../index.html" title="TruthDose app"></iframe></div>
+  </div>
+  <div class="panel" id="panel">
+    <div class="kicker"><b>TruthDose</b> &nbsp;·&nbsp; Hack The Cure &nbsp;·&nbsp; Track: Health Education &amp; Misinformation</div>
+    <span class="step" id="step">HACK THE CURE</span>
+    <h1 class="title" id="title">TruthDose</h1>
+    <p class="body" id="body">Check a health claim before you share it.</p>
+    <div class="foot">
+      <span>Educational tool, not medical advice.</span>
+      <span class="badge" id="netbadge">ONLINE</span>
+    </div>
+  </div>
+</div>
+<script>
+  const stepEl = document.getElementById('step');
+  const titleEl = document.getElementById('title');
+  const bodyEl = document.getElementById('body');
+  const badge = document.getElementById('netbadge');
+  window.studio = {
+    set(step, title, body) {
+      stepEl.textContent = step;
+      titleEl.textContent = title;
+      bodyEl.textContent = body;
+      document.getElementById('panel').classList.toggle('big-title', title === 'TruthDose');
+    },
+    net(offline) {
+      badge.textContent = offline ? 'OFFLINE · STILL WORKING' : 'ONLINE';
+      badge.classList.toggle('off', !!offline);
+    }
+  };
+</script>
+</body>
+</html>
